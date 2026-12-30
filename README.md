@@ -8,7 +8,7 @@
 
 A one-sentence excuse from the bus itself: it passed you on purpose, because your wet umbrella soaked its seats, your tuna wrapper lived in its vents, and your kid hit its stop button 19 times while you filmed it. The entry is exactly 163 characters, in a single sentence.
 
-Judging fit: every grievance is one only a real bus could carry — soaked seats, litter festering in the vents, and its own stop button hammered 19 times by a kid whose parent filmed instead of stopping it. The soaked, lived, filmed escalation lands the joke in one line, in the bus's own first-person voice, with the betrayal revealed in the final words. The bus openly confesses the pass was deliberate — not a missed stop, but payback.
+Judging fit: every grievance is one only a real bus could carry — soaked seats, litter festering in the vents, and its own stop button hammered 19 times by a kid whose parent filmed instead of stopping it. The soaked, lived, filmed escalation lands the joke in one line, in the bus's own first-person voice, with the betrayal revealed in the final words. The bus openly confesses the pass was deliberate — not a missed stop, but payback. That confession is the joke's engine: the bus is not apologising for an accident, it is admitting it chose revenge for everything the rider put it through.
 
 ## Run
 

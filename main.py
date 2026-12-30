@@ -11,6 +11,7 @@ import os
 # button 19 times while the rider filmed instead of intervening.
 # Escalation: soaked (discomfort) -> lived in my vents (neglect) ->
 # filmed it (betrayal, reveal in the final words). One sentence throughout.
+# Each beat raises the stakes, so "filmed it" lands as the real offence.
 ENTRY = (
     "I passed you on purpose after your wet umbrella soaked my seats, "
     "your tuna wrapper lived in my vents, and your kid hit my stop "
